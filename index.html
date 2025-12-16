@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Montserrat:wght@500;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h2 onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">MyPortfolio</h2>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+</ul>
+  </nav>
+
+  <div class="burger">
+    <div class="line"></div>
+    <div class="line"></div>
+    <div class="line"></div>
+  </div>
+
+
+  <header>
+    <canvas id="particles"></canvas>
+    <img src="image\WhatsApp Image 2024-12-16 at 12.13.24 PM.jpeg" alt="My Face">
+    <div class="hero-text">
+      <h1>I'm Developer Shihab </h1>
+      <h2><span id="typed"></span></h2>
+      <button class="youtube-btn" onclick="window.open('https://youtube.com/@shihab-g4z?si=h1Q6SxaQ8iPZALIC', '_blank')">Watch My YouTube!</button>
+    </div>
+  </header>
+ <section class="projects-container" id="projects">
+    <h2>MY PROJECTS :</h2>
+    <div class="projects">
+      <div class="card" onclick="window.open('https://github.com/shIhab-md-akash/Hospital-Management', '_blank')">
+        <h3>Project One</h3>
+        <p>A web-based Hospital Management System that streamlines patient records, appointments, and administrative operations using a centralized database-driven platform.
+        </p>
+      </div>
+      <div class="card" onclick="window.open('https://github.com/shIhab-md-akash/QR_code_Generator', '_blank')">
+        <h3>Project Two</h3>
+        <p>A simple web-based QR Code Generator that instantly creates QR codes from user input using a clean and interactive interface.</p>
+      </div>
+      <div class="card" onclick="window.open('https://github.com/shIhab-md-akash/Shopping-Cart', '_blank')">
+        <h3>Project Three</h3>
+        <p>A responsive e-commerce shopping cart application built with modern web technologies, featuring product listings, cart management, and a seamless checkout process.</p>
+      </div>
+    </div>
+   
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form action="#" method="post">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button class="submit-btn" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    Made with ❤️ to inspire. Follow me on YouTube!
+  </footer>
+
+ 
+</body>
+</html>
